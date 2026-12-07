@@ -1,4 +1,4 @@
-# Symphony Of War TA-KU mode 1.0.3
+# Symphony Of War TA-KU mode 1.0.4
 
 SymphonyOfWar의 JRPG 스타일의 일러스트 변경 및 보이스 추가 모드입니다.
 
@@ -8,6 +8,11 @@ SymphonyOfWar의 JRPG 스타일의 일러스트 변경 및 보이스 추가 모�
 <tr><td><img src="images/title-base-before.png" width="400" alt=""></td><td><img src="images/title-base-after.png" width="400" alt=""></td></tr>
 <tr><td><img src="images/title-legends-before.png" width="400" alt=""></td><td><img src="images/title-legends-after.png" width="400" alt=""></td></tr>
 </table>
+
+## 1.0.4 변경 사항
+
+- Steam 1.11.02 지원
+- 남성 주인공 기본 대형 초상화의 망토 구도 수정
 
 ## 1.0.3 변경 사항
 
@@ -33,11 +38,11 @@ SymphonyOfWar의 JRPG 스타일의 일러스트 변경 및 보이스 추가 모�
 
 **[최신 버전 다운로드](https://github.com/greedThread/takumode_symphony_of_war/releases/latest)**
 
-Releases의 `TA-KU-mode-1.0.3.zip`을 받으세요. `Source code` 파일은 설치 패키지가 아닙니다.
+Releases의 `TA-KU-mode-1.0.4.zip`을 받으세요. `Source code` 파일은 설치 패키지가 아닙니다.
 
 ## 설치 및 업데이트
 
-지원 버전: **1.10.23 일반판(DLC 없음) / LEGENDS**. 원본 게임이 필요합니다.
+지원 버전: **Steam 1.11.02 / 1.10.23 일반판(DLC 없음)·LEGENDS**. 원본 게임이 필요합니다.
 
 1. 게임을 종료하고 ZIP을 모두 압축 해제합니다.
 2. `TA-KU-mode-Installer.exe`를 실행합니다.
